@@ -5,9 +5,10 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <nav className="navbar">
-      <Link to="/" className="navbar-logo">Inshorts Clone</Link>
+      <Link to="/" className="navbar-logo">CURRENTZ</Link>
     </nav>
   );
 }
 
 export default Navbar;
+
